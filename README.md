@@ -1,9 +1,21 @@
 # Paper reproductions
 
-I check published AI and LLM-evaluation papers against their released code and data: whether the numbers in the paper come out of the files the authors shared. When something's missing or off, I tell the authors first, and write it up here once it's settled.
+I check the numbers in AI and LLM-eval papers against the code and data the authors released. These are the ones I've checked so far.
 
 Sunny Raghvendra Singh · [sunny@firstlightdog.com](mailto:sunny@firstlightdog.com)
 
-| Paper | Result | Note |
+| Paper | What I found | Note |
 |---|---|---|
-| Difference-in-Differences on a Censored Rating Scale Can Manufacture an Effect (arXiv 2608.27309) | Primary results reproduce. Missing GPT judge ratings flagged and added by the authors. | [ability-levels-audit](ability-levels-audit/) |
+| Difference-in-Differences on a Censored Rating Scale Can Manufacture an Effect (arXiv 2608.27309) | Primary results match. The authors added two missing rating files. | [ability-levels-audit](ability-levels-audit/) |
+| JudgeSense: A Benchmark for Prompt Sensitivity in LLM-as-a-Judge Systems (arXiv 2604.23478) | The author reproduced my reruns and credited the check in the errata. | [judgesense-check](judgesense-check/) |
+| Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling (arXiv 2612.23275) | Human-validation numbers match. Two script inputs are missing. No reply yet. | [meaning-first-simplification-check](meaning-first-simplification-check/) |
+| corr-vs-ce-llm-judges-need-proper-scores-evals, Experiment 53 | Three calibrated results lose Holm significance when repeated groups share a bootstrap weight. No reply yet. | [corr-vs-ce-exp53-check](corr-vs-ce-exp53-check/) |
+| Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation (arXiv 2612.02543) | 98 Stage B placeholder answers left in. Gap 21.35% → 19.82%. Main result holds. No reply yet. | [numina-hard-guess-check](numina-hard-guess-check/) |
+| DEBISS-eval: Expert-Annotated Assessment of Brazilian Portuguese Debate Data for LLM Evaluation (arXiv 2612.01856) | Table 7 reports pairwise agreement as all-three agreement. Tables 12–13 don't reproduce. No reply yet. | [debiss-eval-check](debiss-eval-check/) |
+| Multiplicity Amnesia and Paralysis in LLM Data Agents (arXiv 2612.15333) | Code uses a different test than the paper says. No live verdicts change; some replay results do. | [signal-guard-check](signal-guard-check/) |
+| Confidently Wrong: Auditing Plausibility Bias in GUI Grounding Verifiers (arXiv 2612.07265) | All three leads are explained in the paper or supplement. | [confidently-wrong-check](confidently-wrong-check/) |
+| Rubric-as-a-Variable: A Large-Scale Controlled Study of Rubric Design Properties and LLM-Judge Reliability (arXiv 2612.22475) | All three leads are explained. The author separately corrected the rankings on 18 Dec. | [rubric-as-a-variable-check](rubric-as-a-variable-check/) |
+| The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated (arXiv 2612.13623) | Released tables match the headline numbers. | [mismeasure-of-toxicity-check](mismeasure-of-toxicity-check/) |
+| Confident, Not Calibrated: Auditing System-One Decision Models and LLMs for Automated Triage (arXiv 2612.00235) | The numbers I could check match the released CSVs. | [trustgate-check](trustgate-check/) |
+| Refusal Is Not Scored: A Coverage Limit in Content-Based Bias Evaluation (arXiv 2611.33690) | Released CSVs match the headline numbers. | [bias-eval-construct-validity-check](bias-eval-construct-validity-check/) |
+| Behind Aggregate Scores: What Systematically Varying Arena-Hard's LLM Judge Reveals (arXiv 2610.30512) | The one bug I found was already reported by someone else. | [llm-judge-release-check](llm-judge-release-check/) |
