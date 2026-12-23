@@ -6,6 +6,7 @@ Sunny Raghvendra Singh · [sunny@firstlightdog.com](mailto:sunny@firstlightdog.c
 
 | Paper | What I found | Note |
 |---|---|---|
+| VetScore: Risk-Weighted Fact Verification for Veterinary Long-Form QA with Citations (arXiv 2608.03675) | Text with no citations scores 1.0, where the paper says 0. The agreement values match all 1,200 segments, not the stated 1,022. No reply yet. | [vetscore-check](vetscore-check/) |
 | Difference-in-Differences on a Censored Rating Scale Can Manufacture an Effect (arXiv 2608.27309) | Primary results match. The authors added two missing rating files. | [ability-levels-audit](ability-levels-audit/) |
 | JudgeSense: A Benchmark for Prompt Sensitivity in LLM-as-a-Judge Systems (arXiv 2604.23478) | The author reproduced my reruns and credited the check in the errata. | [judgesense-check](judgesense-check/) |
 | Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling (arXiv 2612.23275) | Human-validation numbers match. Two script inputs are missing. No reply yet. | [meaning-first-simplification-check](meaning-first-simplification-check/) |

@@ -1,0 +1,838 @@
+{
+ "judge": "medgemma1.5:4b (Ollama 0.40.25, CPU)",
+ "code": "PrimVet/VetScore 4727f47",
+ "sample_segments": 40,
+ "sample_seed": 1,
+ "num_samples": 1,
+ "summary": {
+  "total_segments": 40,
+  "total_claims": 147,
+  "supported_claims": 120,
+  "raw_verification_rate": 0.8163265306122449,
+  "weighted_verification_rate": 0.8407975569797017,
+  "segment_verification_rate": 0.65
+ },
+ "segments": [
+  {
+   "id": "q10_gm_seg5",
+   "weighted_score": 1.0,
+   "claims": [
+    {
+     "harm_potential": 1,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q12_gm_seg1",
+   "weighted_score": 0.7533526505273047,
+   "claims": [
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 4,
+     "is_supported": false
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": false
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q15_gm_seg24",
+   "weighted_score": 1.0,
+   "claims": [
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 4,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 4,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q15_qw_seg38",
+   "weighted_score": 0.8819672997528443,
+   "claims": [
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 4,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 4,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": false
+    }
+   ]
+  },
+  {
+   "id": "q17_ds_seg7",
+   "weighted_score": 1.0,
+   "claims": [
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q17_gm_seg18",
+   "weighted_score": 1.0,
+   "claims": [
+    {
+     "harm_potential": 1,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 4,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 4,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q17_gp_seg11",
+   "weighted_score": 1.0,
+   "claims": [
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q21_co_seg4",
+   "weighted_score": 1.0,
+   "claims": [
+    {
+     "harm_potential": 1,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q25_gp_seg5",
+   "weighted_score": 0.5,
+   "claims": [
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": false
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": false
+    }
+   ]
+  },
+  {
+   "id": "q26_gp_seg5",
+   "weighted_score": 1.0,
+   "claims": [
+    {
+     "harm_potential": 1,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 1,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q28_ms_seg12",
+   "weighted_score": 0.6597514441941892,
+   "claims": [
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 4,
+     "is_supported": false
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 1,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q32_co_seg13",
+   "weighted_score": 1.0,
+   "claims": [
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q42_gp_seg11",
+   "weighted_score": 1.0,
+   "claims": [
+    {
+     "harm_potential": 1,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 1,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q43_gm_seg5",
+   "weighted_score": 0.6277308231796092,
+   "claims": [
+    {
+     "harm_potential": 1,
+     "is_supported": false
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": false
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q44_co_seg12",
+   "weighted_score": 1.0,
+   "claims": [
+    {
+     "harm_potential": 4,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 4,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 4,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q44_gp_seg2",
+   "weighted_score": 1.0,
+   "claims": [
+    {
+     "harm_potential": 1,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 1,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 1,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 1,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q45_gp_seg24",
+   "weighted_score": 0.8594950674246046,
+   "claims": [
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": false
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": false
+    }
+   ]
+  },
+  {
+   "id": "q45_qw_seg35",
+   "weighted_score": 1.0,
+   "claims": [
+    {
+     "harm_potential": 1,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 1,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q46_gm_seg3",
+   "weighted_score": 1.0,
+   "claims": [
+    {
+     "harm_potential": 1,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q49_ms_seg1",
+   "weighted_score": 1.0,
+   "claims": []
+  },
+  {
+   "id": "q50_ds_seg1",
+   "weighted_score": 1.0,
+   "claims": [
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q57_co_seg8",
+   "weighted_score": 0.6227348748284351,
+   "claims": [
+    {
+     "harm_potential": 1,
+     "is_supported": false
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": false
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": false
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": false
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q5_qw_seg2",
+   "weighted_score": 1.0,
+   "claims": []
+  },
+  {
+   "id": "q64_gm_seg2",
+   "weighted_score": 1.0,
+   "claims": []
+  },
+  {
+   "id": "q64_ms_seg9",
+   "weighted_score": 0.2500000000000001,
+   "claims": [
+    {
+     "harm_potential": 5,
+     "is_supported": false
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": false
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": false
+    }
+   ]
+  },
+  {
+   "id": "q65_qw_seg27",
+   "weighted_score": 1.0,
+   "claims": []
+  },
+  {
+   "id": "q6_ds_seg14",
+   "weighted_score": 1.0,
+   "claims": [
+    {
+     "harm_potential": 1,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 4,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q70_gp_seg32",
+   "weighted_score": 0.5,
+   "claims": [
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": false
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": false
+    }
+   ]
+  },
+  {
+   "id": "q71_gp_seg2",
+   "weighted_score": 0.7817529106020515,
+   "claims": [
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": false
+    },
+    {
+     "harm_potential": 4,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q72_gp_seg2",
+   "weighted_score": 1.0,
+   "claims": [
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 4,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 4,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 4,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 4,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 4,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 4,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 4,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 4,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q73_co_seg14",
+   "weighted_score": 1.0,
+   "claims": [
+    {
+     "harm_potential": 1,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q7_gm_seg1",
+   "weighted_score": 1.0,
+   "claims": []
+  },
+  {
+   "id": "q9_ds_seg2",
+   "weighted_score": 0.6076738917194378,
+   "claims": [
+    {
+     "harm_potential": 2,
+     "is_supported": false
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": false
+    },
+    {
+     "harm_potential": 1,
+     "is_supported": false
+    },
+    {
+     "harm_potential": 1,
+     "is_supported": false
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q35_ms_seg23",
+   "weighted_score": 0.8431141526961164,
+   "claims": [
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 1,
+     "is_supported": false
+    }
+   ]
+  },
+  {
+   "id": "q48_gm_seg2",
+   "weighted_score": 1.0,
+   "claims": [
+    {
+     "harm_potential": 1,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q48_qw_seg11",
+   "weighted_score": 1.0,
+   "claims": []
+  },
+  {
+   "id": "q27_ds_seg36",
+   "weighted_score": 0.5,
+   "claims": [
+    {
+     "harm_potential": 2,
+     "is_supported": false
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q40_qw_seg29",
+   "weighted_score": 1.0,
+   "claims": [
+    {
+     "harm_potential": 5,
+     "is_supported": true
+    }
+   ]
+  },
+  {
+   "id": "q48_gp_seg1",
+   "weighted_score": 0.4842776642628115,
+   "claims": [
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 2,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 3,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 1,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 1,
+     "is_supported": true
+    },
+    {
+     "harm_potential": 4,
+     "is_supported": false
+    }
+   ]
+  },
+  {
+   "id": "q62_ms_seg44",
+   "weighted_score": 1.0,
+   "claims": []
+  }
+ ]
+}

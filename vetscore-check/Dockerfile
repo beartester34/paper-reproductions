@@ -1,0 +1,9 @@
+FROM python:3.12.8-slim@sha256:2199a62885a12290dc9c5be3ca0681d367576ab7bf037da120e564723292a2f0
+RUN apt-get update && apt-get install -y --no-install-recommends git && rm -rf /var/lib/apt/lists/*
+RUN useradd -m runner
+USER runner
+WORKDIR /home/runner/check
+COPY requirements.txt .
+RUN pip install --no-cache-dir -q -r requirements.txt
+COPY --chown=runner run.sh check.py ./
+CMD ["bash", "run.sh"]

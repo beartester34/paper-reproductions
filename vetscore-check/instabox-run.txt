@@ -1,0 +1,40 @@
+[  0.3s] get_machine: ubuntu
+[  3.2s] resume_machine: wake it
+[  2.0s] exec: find home
+[  2.9s] write_file: run.sh
+[  2.9s] write_file: check.py
+[  2.9s] write_file: requirements.txt
+[  3.0s] write_file: Dockerfile
+[ 20.7s] exec: build a clean container
+[  6.4s] exec: run the check
+
+1. Segments with no citations (authors' CLI)
+PASS  made-up answer, no citations: weighted_verification_rate: 1.0
+PASS  made-up answer, no citations: raw_verification_rate: 0.0
+PASS  released segments with no excerpt text left: 233
+PASS  how many of them get weighted_score 1.0: 233
+
+2. Missing harm score (authors' scoring function)
+PASS  supported claim (harm 1) + unsupported claim (harm 5): 0.02
+PASS  same, but the unsupported claim's harm score is missing: 1.0
+
+3. Dataset size and agreement
+      (segments, claims, verification alpha, harm alpha)
+PASS  full release: (1200, 4986, 0.623, 0.467)
+PASS  segments where every excerpt has a valid match label: (1076, 4346, 0.612, 0.472)
+PASS  segments with no valid citation but some excerpt text: 91
+PASS  some combination of match labels gives 1,022 segments and 4,068 claims: False
+
+4. Other numbers in the paper
+PASS  annotators, practitioners, annotators per task: (18, 6, 15, 15)
+PASS  segments without three annotators (verification, harm): (['q63_co_seg20'], ['q67_ms_seg14'])
+PASS  exponent where harm 5 is half of the total weight: 0.5
+PASS  those thresholds give every released pcm_fair within 0.002: True
+PASS  score where a rating of 4 or more is 50% likely: 3.43
+
+All checks passed
+
+Python 3.12.8, 4 CPUs, 4s in total
+
+[  5.6s] suspend_machine: pause it again
+Total: 51s
