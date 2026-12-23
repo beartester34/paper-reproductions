@@ -31,7 +31,45 @@ Also:
 - All 990 calls per judge came back from the named model, with no errors or unparsed answers.
 - `analysis/analyze.py` still matches `analyze_py_sha256` in `results/plan.json`.
 
-## How to re-run
+## Run it yourself
+
+You need git and Python 3.12 with venv (on Debian and Ubuntu, that's the `python3.12-venv` package). It doesn't call any models.
+
+```bash
+git clone https://github.com/beartester34/paper-reproductions
+cd paper-reproductions/ability-levels-audit
+bash run.sh
+```
+
+It downloads the authors' release at `6f966d0`, installs the numpy and scipy versions they pinned, runs their three scripts and compares the results with the paper. You get PASS or FAIL for each number.
+
+It covers the main results, the sign rule and the authors' saved files. The hash, timestamp and call-count checks listed above were separate, and `run.sh` doesn't repeat them.
+
+To run it on an [InstaBox](https://instabox.sh) machine, sign in to their CLI and use the name of your machine. It needs Docker, which their default `agent-browser` template has:
+
+```bash
+python3 instabox_run.py MACHINE
+```
+
+This goes through InstaBox's MCP server. It wakes the machine if it's paused, copies the files, builds a clean container and runs the check. If the machine was paused, it gets paused again. If it was already running, it's left running. The base Docker image is pinned by its hash.
+
+My last run is in [instabox-run.txt](instabox-run.txt).
+
+### What a run costs
+
+Timed on 23 Dec 2026 on a free InstaBox machine (4 vCPU, 8 GiB). The base Docker image was already on the machine. My first run, which had to download it, took 56 seconds in total:
+
+| | |
+|---|---|
+| The check itself, including downloads | 14 seconds |
+| Everything, from waking the machine to pausing it | 51 seconds |
+| What I paid | $0 (free plan) |
+| Same run at InstaBox's paid rates | under $0.001 for CPU and memory |
+| Model API calls | $0 |
+
+The paid figure uses $0.004 per vCPU-hour and $0.00225 per GiB-hour. It leaves out storage and data transfer.
+
+## Run the authors' scripts by hand
 
 Install the numpy and scipy versions pinned in `requirements.txt`. The scripts don't call any models.
 

@@ -1,0 +1,31 @@
+[  0.3s] get_machine: ubuntu
+[  2.2s] resume_machine: wake it
+[  2.2s] exec: find home
+[  3.0s] write_file: run.sh
+[  2.9s] write_file: check.py
+[  2.9s] write_file: Dockerfile
+[ 14.1s] exec: build a clean container
+[  7.4s] exec: run the check
+
+== Authors' script
+stage_a: HARD N=200 rel gap=20.79%
+stage_b: HARD N=681 rel gap=21.00%
+combined hard: N=881 rel gap=21.35%
+combined  all: N=3729 rel gap=37.92%
+combined easy: N=1689 rel gap=48.91%
+AIME control: N=210 rel gap=41.74%
+
+== My check
+PASS  Problems, as released                        881  (expected 881)
+PASS  Placeholder answers, stage A                   0  (expected 0)
+PASS  Placeholder answers, stage B                  98  (expected 98)
+PASS  Gap %, as released                         21.35  (expected 21.35)
+PASS  Gap %, placeholders removed                19.82  (expected 19.82)
+PASS  Stage A vs B, as released (pp)              0.21  (expected 0.21)
+PASS  Stage A vs B, placeholders removed (pp)     1.83  (expected 1.83)
+RESULT: PASS
+
+Python 3.13.18, 4 CPUs, 4s in total
+
+[  4.2s] suspend_machine: pause it again
+Total: 40s

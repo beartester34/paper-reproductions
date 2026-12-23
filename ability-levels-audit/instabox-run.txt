@@ -1,0 +1,28 @@
+[  0.3s] get_machine: ubuntu
+[  2.2s] resume_machine: wake it
+[  2.0s] exec: find home
+[  2.8s] write_file: run.sh
+[  2.9s] write_file: check.py
+[  2.9s] write_file: requirements.txt
+[  2.9s] write_file: Dockerfile
+[ 11.0s] exec: build a clean container
+[ 17.2s] exec: run the check
+
+PASS  Claude Opus 4.8: main result                 0.085  (expected 0.085)
+PASS  Claude Opus 4.8: p-value                     0.684  (expected 0.684)
+PASS  GPT-5.6 Sol: main result                    -0.318  (expected -0.318)
+PASS  GPT-5.6 Sol: p-value                        0.0293  (expected 0.0293)
+PASS  GPT-5.6 Sol: sign rule applies                   8  (expected 8)
+PASS  GPT-5.6 Sol: sign rule holds                     8  (expected 8)
+PASS  GPT-5.6 Sol: same as authors' saved file      True  (expected True)
+PASS  GPT-4.1: main result                          0.08  (expected 0.08)
+PASS  GPT-4.1: p-value                             0.281  (expected 0.281)
+PASS  GPT-4.1: sign rule applies                       3  (expected 3)
+PASS  GPT-4.1: sign rule holds                         3  (expected 3)
+PASS  GPT-4.1: same as authors' saved file          True  (expected True)
+RESULT: PASS
+
+Python 3.12.8, 4 CPUs, 14s in total
+
+[  5.7s] suspend_machine: pause it again
+Total: 51s
