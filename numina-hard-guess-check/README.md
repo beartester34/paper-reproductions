@@ -37,7 +37,9 @@ python3 instabox_run.py MACHINE
 
 This goes through InstaBox's MCP server. It wakes the machine if it's paused, copies the files, builds a clean container and runs the check. If the machine was paused, it gets paused again. If it was already running, it's left running. The base Docker image is pinned by its hash.
 
-My last run is in [instabox-run.txt](instabox-run.txt).
+The log of the run timed below is in [instabox-run.txt](instabox-run.txt).
+
+Watch a later run: [2-minute video](https://beartester34.github.io/instabox-paper-checks.mp4). It covers both papers, and this one took 41 seconds.
 
 ### What a run costs
 
