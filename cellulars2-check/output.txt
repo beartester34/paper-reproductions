@@ -1,0 +1,28 @@
+1. ConTester files
+   pairs per file: {36: 4, 366: 19} | original file: 366
+   full files with exactly the original pairs and labels: 19 of 19
+   sample 333: ('the attach attempt counter is equal to 5', 'the UE should set the attach attempt counter to 5', 1)
+   100% file deepseek_external/eval_stage3/constester.json: sample 333 label 1, answer 1
+   100% file qwen_external/eval_stage3/constester.json: sample 333 label 1, answer 1
+   100% file sonnet5/evla_outputs_specfusion_specanchor_kg/constester.json: sample 333 label 1, answer 1
+2. Qwen3-Plus on CCQA
+   Base         28 / 222 = 12.61%
+   SpecFusion   8 / 22 = 36.36%
+   +SpecAnchor  11 / 22 = 50.00%
+   Full         202 / 222 = 90.99%
+   the two middle files have the same questions: True
+3. Evidence, Claude Sonnet 5, +SpecAnchor, CCQA
+   marked correct in the file:                222 / 222 = 100.00%
+   records with an empty clause_id:           222
+   authors' function on the saved lists:      222 / 222 = 100.00%
+   the same without items with an empty id:   204 / 222 = 91.89%
+   all gold clause numbers retrieved:         124 / 222 = 55.86%
+   example CCQA-0007 | gold: ['8.3.1.3', '8.3.2.3'] | retrieved: ['8.3.12.5', '8.3.6.12', '8.3.20.6', '8.3.17.3', '', '', '', ''] | evidence_correct: True
+4. Claude Sonnet 5 on CCQA (paper: 19.37, 62.61, 67.12, 90.00)
+   base                       43 / 222 = 19.37%
+   specfuion                  139 / 222 = 62.61%
+   specfuion_specanchor       149 / 222 = 67.12%
+   specfuion_specanchor_kg    149 / 222 = 67.12%
+5. DeepSeek vulnerability labeling
+   records 150, different questions 100, records 51-100 equal 101-150: True
+   specifications: {'TS 24.301': 49, 'TS24.301 ': 1, 'TS 38.331': 100}
