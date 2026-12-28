@@ -6,6 +6,7 @@ Sunny Raghvendra Singh · [sunny@firstlightdog.com](mailto:sunny@firstlightdog.c
 
 | Paper | What I found | Note |
 |---|---|---|
+| EXHIB: A Benchmark for Realistic and Diverse Evaluation of Function Similarity in the Wild (arXiv 2604.01554) | The ranking notebook gives wrong ranks on the Semantic lists, and the Semantic table has MRR@10 below Recall@1. Three Obfuscation rows do not fit the recall figure. No reply yet. | [exhib-ranking-check](exhib-ranking-check/) |
 | VetScore: Risk-Weighted Fact Verification for Veterinary Long-Form QA with Citations (arXiv 2608.03675) | Text with no citations scores 1.0, where the paper says 0. The agreement values match all 1,200 segments, not the stated 1,022. No reply yet. | [vetscore-check](vetscore-check/) |
 | Difference-in-Differences on a Censored Rating Scale Can Manufacture an Effect (arXiv 2608.27309) | Primary results match. The authors added two missing rating files. | [ability-levels-audit](ability-levels-audit/) |
 | JudgeSense: A Benchmark for Prompt Sensitivity in LLM-as-a-Judge Systems (arXiv 2604.23478) | The author reproduced my reruns and credited the check in the errata. | [judgesense-check](judgesense-check/) |

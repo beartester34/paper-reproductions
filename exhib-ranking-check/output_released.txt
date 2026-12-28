@@ -1,0 +1,29 @@
+1. Semantic ranking lists (Zenodo, db_dataset5)
+   positive pairs 200, negatives 20000, distinct left functions 172
+   negatives per left function: {100: 148, 200: 20, 300: 4}
+2. The notebook's own compute_ranking() on these lists (rank_method='max')
+   perfect model            Recall@1 0.860  MRR@10 0.859   (should be 1 and 1)
+   same score for all pairs Recall@1 0.860  MRR@10 0.859   (see the note on ties)
+   random scores, 200 runs  Recall@1 0.072  MRR@10 0.024   (chance is 0.010 and 0.029; MRR@10 is the median)
+   random runs with infinite MRR@10 (a rank of 0): 22 of 200   (should be 0)
+   random runs with MRR@10 below Recall@1: 178 of 200   (should be 0)
+3. Printed Semantic table: MRR@10 can never be below Recall@1
+   below in 8 of 9 rows: FunctionSimSearch, Asm2Vec, Massarelli, Gemini, SAFE, Zeek, Trex, HermesSim
+4. Printed Obfuscation table against the paper's own Recall@K figure
+   MRR@10 >= R@1 + (R@5 - R@1)/5 + (R@10 - R@5)/10, with R@1 rounded down by 0.005
+   Trex               printed 0.32  at least 0.342  NOT POSSIBLE
+   Gemini             printed 0.25  at least 0.211  ok
+   FunctionSimSearch  printed 0.17  at least 0.142  ok
+   Massarelli         printed 0.43  at least 0.350  ok
+   SAFE               printed 0.46  at least 0.502  NOT POSSIBLE
+   Zeek               printed 0.40  at least 0.456  NOT POSSIBLE
+   Asm2Vec            printed 0.19  at least 0.180  ok
+   FCatalog           printed 0.38  at least 0.361  ok
+   HermesSim          printed 1.00  at least 0.996  ok
+5. Trex input in Models/Trex/NeuralNetwork/trex_inference.py
+   byte1..byte4 for any function: {'byte1': '## ## ##', 'byte2': '## ## ##', 'byte3': '## ## ##', 'byte4': '## ## ##'}
+6. Tot 100, FunctionSimSearch on Firmware: (106 + 28) / 7697 * 100 = 1.74 (printed 0.37)
+Note on ties: rank_method='max' gives rank 1 to a tie for the highest score. This is separate from the bug,
+and fix.diff does not change it. With 'min', the same-score model gets 0.
+
+RESULT: REPRODUCED
