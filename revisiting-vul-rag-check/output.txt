@@ -1,0 +1,53 @@
+1. Test pairs whose CVE is also in the knowledge base of the same CWE
+   CWE-264   27 of  31
+   CWE-119   25 of  44
+   CWE-125   18 of  35
+   CWE-200   21 of  39
+   CWE-362   70 of  81
+   CWE-401    9 of  26
+   CWE-416  127 of 166
+   CWE-787   31 of  47
+   CWE-476   35 of  71
+   CWE-20    32 of  46
+   all      395 of 586 = 67.4%
+   same code in both, CWE-416: 3 pairs, ids [3354, 3351, 3108]
+
+2. Pairwise accuracy, split by overlap (the paper gives 0.25 as the random baseline)
+   model              pairs   all  in KB not in KB   diff same CWE        95% range   same CVE is the first item shown
+   DeepSeek-Coder-V2    565  0.22  0.209     0.232 -0.023   -0.012  -0.088 to +0.065   570 of 776
+   Qwen2.5-Coder-32B    586  0.25  0.304     0.147 +0.157   +0.163  +0.084 to +0.247   572 of 790
+   Qwen3-Coder-30B      586  0.28  0.314     0.220 +0.094   +0.103  +0.020 to +0.186   598 of 790
+   Qwen2.5-32B          586  0.25  0.286     0.173 +0.113   +0.116  +0.036 to +0.199   573 of 790
+   DeepSeek-R1-32B      586  0.29  0.319     0.225 +0.094   +0.082  -0.001 to +0.164   584 of 790
+   QwQ-32B              586  0.29  0.329     0.199 +0.130   +0.141  +0.064 to +0.222   579 of 790
+   DeepSeek-R1-8B       586  0.29  0.304     0.257 +0.047   +0.074  -0.008 to +0.157   542 of 790
+   DeepSeek-R1-14B      586  0.27  0.304     0.215 +0.089   +0.091  +0.016 to +0.168   567 of 790
+   Qwen2.5-Coder-3B     586  0.24  0.215     0.293 -0.078   -0.071  -0.158 to +0.013   577 of 790
+   Qwen2.5-Coder-7B     586  0.08  0.086     0.073 +0.013   +0.027  -0.029 to +0.082   576 of 790
+   Qwen2.5-Coder-14B    586  0.24  0.266     0.188 +0.077   +0.095  +0.018 to +0.176   573 of 790
+   Qwen3-4B             586  0.25  0.268     0.204 +0.064   +0.069  -0.006 to +0.147   576 of 790
+   Qwen3-8B             586  0.24  0.289     0.147 +0.142   +0.163  +0.091 to +0.238   587 of 790
+   Qwen3-14B            586  0.22  0.256     0.141 +0.114   +0.136  +0.065 to +0.208   597 of 790
+   Qwen3-30B            586  0.25  0.266     0.209 +0.056   +0.062  -0.021 to +0.142   607 of 790
+   higher with overlap: 13 of 15 models; below 0.25 without overlap: 13 of 15
+   95% range above zero: 8 of 15
+   mean over the models: in KB 0.268, not in KB 0.195
+   pairs not in the KB of their CWE, but in the KB of another CWE: 12
+
+3. Best and worst CWE per model
+   DeepSeek-Coder-V2  best CWE-119      worst CWE-200      CWE-264 0.23  CWE-20 0.27
+   Qwen2.5-Coder-32B  best CWE-264      worst CWE-20       CWE-264 0.42  CWE-20 0.20
+   Qwen3-Coder-30B    best CWE-264      worst CWE-200/401  CWE-264 0.39  CWE-20 0.28
+   Qwen2.5-32B        best CWE-264      worst CWE-20       CWE-264 0.45  CWE-20 0.20
+   DeepSeek-R1-32B    best CWE-264      worst CWE-20       CWE-264 0.55  CWE-20 0.13
+   QwQ-32B            best CWE-264      worst CWE-787      CWE-264 0.48  CWE-20 0.22
+   DeepSeek-R1-8B     best CWE-401      worst CWE-20       CWE-264 0.29  CWE-20 0.24
+   DeepSeek-R1-14B    best CWE-362      worst CWE-20       CWE-264 0.23  CWE-20 0.20
+   Qwen2.5-Coder-3B   best CWE-200      worst CWE-125      CWE-264 0.26  CWE-20 0.33
+   Qwen2.5-Coder-7B   best CWE-401      worst CWE-362      CWE-264 0.06  CWE-20 0.07
+   Qwen2.5-Coder-14B  best CWE-125      worst CWE-20       CWE-264 0.23  CWE-20 0.17
+   Qwen3-4B           best CWE-125      worst CWE-20       CWE-264 0.29  CWE-20 0.17
+   Qwen3-8B           best CWE-264      worst CWE-20       CWE-264 0.32  CWE-20 0.22
+   Qwen3-14B          best CWE-264      worst CWE-20       CWE-264 0.35  CWE-20 0.13
+   Qwen3-30B          best CWE-264      worst CWE-787      CWE-264 0.55  CWE-20 0.20
+   CWE-264 is best in 8 of 15, CWE-20 is worst in 9 of 15
