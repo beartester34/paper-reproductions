@@ -1,0 +1,19 @@
+Category 1: 17640 answers. Raw answer agrees with the saved score: 17638, disagrees: 0, not clear (saved score used): 2
+   not clear: gpt-5-minimal seed 231 question 73, saved as 1
+Category 2: 3750 answers. Agree with the saved prediction: 3749, disagree: 0, not clear (saved prediction used): 1
+One-shot gpt-5-minimal: 0.737. Printed +/- 0.065; 1.96 x standard error = 0.029, 1.96 x standard deviation = 0.065
+   answers that differ from the saved prediction: 0 []; predictions without a saved answer: 0 {}; accuracy with the saved answers used instead: 0.737
+One-shot gemini-flash: 0.661. Printed +/- 0.073; 1.96 x standard error = 0.032, 1.96 x standard deviation = 0.073
+   answers that differ from the saved prediction: 10 [(231, 64, 'yes saved as no'), (231, 70, 'yes saved as no'), (231, 74, 'no saved as yes'), (231, 76, 'yes saved as no'), (231, 78, 'no saved as yes'), (231, 80, 'no saved as yes'), (231, 84, 'no saved as yes'), (764, 70, 'no saved as yes'), (764, 72, 'yes saved as no'), (764, 80, 'yes saved as no')]; predictions without a saved answer: 29 {231: 14, 764: 15}; accuracy with the saved answers used instead: 0.661
+GPT-5-High on Laplace report-noisy-max: 489 of 490 correct
+
+Printed values that match the recount
+  Category 1, accuracy: 42 of 42
+  Category 1, +/-: 36 of 36
+  Category 2, F1/precision/recall: 18 of 18
+  Category 2, +/-: 18 of 18
+  Topic table (18 topics, 2 models): 36 of 36
+  Reasoning quality: 12 of 12
+  Reasoning quality, +/-: 12 of 12
+  One-shot: 2 of 2
+  Total: 176 of 176

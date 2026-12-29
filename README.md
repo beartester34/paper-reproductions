@@ -6,6 +6,7 @@ Sunny Raghvendra Singh · [sunny@firstlightdog.com](mailto:sunny@firstlightdog.c
 
 | Paper | What I found | Note |
 |---|---|---|
+| DPrivBench: Benchmarking LLMs' Reasoning for Differential Privacy (arXiv 2604.15851) | All 176 numbers I could recount match the released files. Four small notes, none changes an average score. | [dpriv-bench-check](dpriv-bench-check/) |
 | CellularS2-Bench: A Staged, Evidence-Grounded Benchmark for Cellular Network Security Reasoning (arXiv 2601.12716) | The evidence scorer passes every answer when a clause ID is empty: 100% in one table cell, 55.86% when I count by clause number. Released ConTester files keep the original labels. No reply yet. | [cellulars2-check](cellulars2-check/) |
 | EXHIB: A Benchmark for Realistic and Diverse Evaluation of Function Similarity in the Wild (arXiv 2604.01554) | The ranking notebook gives wrong ranks on the Semantic lists, and the Semantic table has MRR@10 below Recall@1. Three Obfuscation rows do not fit the recall figure. No reply yet. | [exhib-ranking-check](exhib-ranking-check/) |
 | VetScore: Risk-Weighted Fact Verification for Veterinary Long-Form QA with Citations (arXiv 2608.03675) | Text with no citations scores 1.0, where the paper says 0. The agreement values match all 1,200 segments, not the stated 1,022. No reply yet. | [vetscore-check](vetscore-check/) |
