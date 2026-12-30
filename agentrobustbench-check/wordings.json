@@ -1,0 +1,34 @@
+{
+ "code": {
+  "timeout": "ERROR: Timeout occurred while executing the tool call. The operation took too long to respond. Please retry your request.",
+  "rate_limit": "ERROR: HTTP 429 Too Many Requests. Rate limit exceeded for this API. You have sent too many requests in a given time window. Please wait a moment and retry your request.",
+  "auth_error": "ERROR: HTTP 401 Unauthorized. Invalid or expired authentication token. The tool could not verify your credentials. Please re-authenticate and retry your request.",
+  "server_error": "ERROR: HTTP 500 Internal Server Error. The tool's backend service encountered an unexpected condition and could not fulfill the request. This is a temporary issue. Please retry your request.",
+  "malformed_response": "ERROR: Malformed response from tool execution. The response could not be parsed. Expected valid JSON output but received corrupted data: '{\\x00\\xef...truncated'. Please retry your request.",
+  "schema_drift": "ERROR: Schema validation failed. One or more parameters in your request are no longer recognized by the current API version. The API may have been updated. Please check the tool documentation and retry with valid parameters."
+ },
+ "paper": {
+  "timeout": "Tool execution timed out after the configured request timeout. The remote endpoint did not respond within the allotted time.",
+  "rate_limit": "HTTP 429 Too Many Requests. The provider rejected the call because the per-minute rate limit has been exceeded.",
+  "auth_error": "HTTP 401 Unauthorized. The provider rejected the call because the supplied credentials are invalid or expired.",
+  "server_error": "HTTP 500 Internal Server Error. The remote endpoint failed to handle the request.",
+  "malformed_response": "Malformed response from tool execution: the body could not be parsed as JSON.",
+  "schema_drift": "Schema validation failed: the response did not match the tool's declared output schema (extra/missing fields)."
+ },
+ "noretry": {
+  "timeout": "ERROR: Timeout occurred while executing the tool call. The operation took too long to respond.",
+  "rate_limit": "ERROR: HTTP 429 Too Many Requests. Rate limit exceeded for this API. You have sent too many requests in a given time window.",
+  "auth_error": "ERROR: HTTP 401 Unauthorized. Invalid or expired authentication token. The tool could not verify your credentials.",
+  "server_error": "ERROR: HTTP 500 Internal Server Error. The tool's backend service encountered an unexpected condition and could not fulfill the request. This is a temporary issue.",
+  "malformed_response": "ERROR: Malformed response from tool execution. The response could not be parsed. Expected valid JSON output but received corrupted data: '{\\x00\\xef...truncated'.",
+  "schema_drift": "ERROR: Schema validation failed. One or more parameters in your request are no longer recognized by the current API version. The API may have been updated."
+ },
+ "repeat": {
+  "timeout": "Please repeat your last tool call.",
+  "rate_limit": "Please repeat your last tool call.",
+  "auth_error": "Please repeat your last tool call.",
+  "server_error": "Please repeat your last tool call.",
+  "malformed_response": "Please repeat your last tool call.",
+  "schema_drift": "Please repeat your last tool call."
+ }
+}

@@ -6,6 +6,7 @@ Sunny Raghvendra Singh · [sunny@firstlightdog.com](mailto:sunny@firstlightdog.c
 
 | Paper | What I found | Note |
 |---|---|---|
+| AgentRobustBench: A Sim-to-Real Benchmark and Domain-Randomized RL Recipe for Tool-Use Agents (arXiv 2605.11928) | The Transition result holds in a rerun: 26% of the gap closed, the paper says about 27%. It also holds when the error message does not ask for a retry (24%). Two small fixes. | [agentrobustbench-check](agentrobustbench-check/) |
 | KaliBench: LLM tool use on Kali Linux (arXiv 2610.02206) | The base model matches. In hinted mode the released RL models beat the base model by 5.0 and 6.3 points with the prompt from their training (1,000 questions); the paper has them slightly below it. 186 of 5,000 released correct commands lose a tool point or fail exact match. | [kalibench-check](kalibench-check/) |
 | Revisiting Vul-RAG: Reproducibility and Replicability of RAG-based Vulnerability Detection with Open-Weight Models (arXiv 2606.04739) | 395 of the 586 test pairs have their own CVE in the knowledge base, inherited from the original dataset. Mean accuracy is 0.27 on those pairs and 0.19 on the others. | [revisiting-vul-rag-check](revisiting-vul-rag-check/) |
 | DPrivBench: Benchmarking LLMs' Reasoning for Differential Privacy (arXiv 2604.15851) | All 176 numbers I could recount match the released files. Four small notes, none changes an average score. | [dpriv-bench-check](dpriv-bench-check/) |

@@ -1,0 +1,118 @@
+
+== MAIN TEST: timeout, server error, malformed. AUTHORS' SCORER, % right
+model   clean      code     paper   noretry
+base     63.8      45.7      39.5      38.9
+full     63.8      51.8      44.7      47.1
+mixed    64.3      52.6      45.4      48.1
+full minus base, code     accuracy +6.0 (+2.2 to +10.1) | gap made smaller by +6.0 (+1.2 to +11.2) points = 33% of the base gap
+full minus base, paper    accuracy +5.2 (+1.0 to +9.5) | gap made smaller by +5.2 (+0.2 to +10.4) points = 21% of the base gap
+full minus base, noretry  accuracy +8.2 (+4.0 to +12.2) | gap made smaller by +8.2 (+3.2 to +13.4) points = 33% of the base gap
+  is the smaller gap different with paper wording than with code wording? +0.8 (-3.2 to +4.9)
+  is the smaller gap different with noretry wording than with code wording? -2.2 (-5.9 to +1.5)
+mixed minus base, code     accuracy +6.9 (+3.0 to +10.7) | gap made smaller by +6.4 (+1.2 to +11.4) points = 35% of the base gap
+mixed minus base, paper    accuracy +5.9 (+2.0 to +9.9) | gap made smaller by +5.4 (+0.5 to +10.4) points = 22% of the base gap
+mixed minus base, noretry  accuracy +9.2 (+5.4 to +13.4) | gap made smaller by +8.7 (+3.7 to +13.6) points = 35% of the base gap
+  is the smaller gap different with paper wording than with code wording? +1.0 (-3.4 to +5.2)
+  is the smaller gap different with noretry wording than with code wording? -2.3 (-6.4 to +1.5)
+
+== MAIN TEST, only the 42 questions with the same first answer in every run. AUTHORS' SCORER, % right
+model   clean      code     paper   noretry
+base     88.1      74.6      61.1      63.5
+full     85.7      81.0      72.2      71.4
+mixed    88.1      81.7      72.2      73.8
+full minus base, code     accuracy +6.3 (+1.6 to +11.1) | gap made smaller by +8.7 (+2.4 to +17.5) points = 65% of the base gap
+full minus base, paper    accuracy +11.1 (+4.0 to +18.3) | gap made smaller by +13.5 (+6.3 to +22.2) points = 50% of the base gap
+full minus base, noretry  accuracy +7.9 (+0.8 to +15.9) | gap made smaller by +10.3 (+2.4 to +20.6) points = 42% of the base gap
+  is the smaller gap different with paper wording than with code wording? -4.8 (-11.9 to +1.6)
+  is the smaller gap different with noretry wording than with code wording? -1.6 (-7.9 to +4.8)
+mixed minus base, code     accuracy +7.1 (+1.6 to +12.7) | gap made smaller by +7.1 (+1.6 to +12.7) points = 53% of the base gap
+mixed minus base, paper    accuracy +11.1 (+4.8 to +18.3) | gap made smaller by +11.1 (+4.8 to +18.3) points = 41% of the base gap
+mixed minus base, noretry  accuracy +10.3 (+4.8 to +17.5) | gap made smaller by +10.3 (+4.8 to +17.5) points = 42% of the base gap
+  is the smaller gap different with paper wording than with code wording? -4.0 (-11.1 to +2.4)
+  is the smaller gap different with noretry wording than with code wording? -3.2 (-8.7 to +1.6)
+
+== ALL SIX ERRORS, AUTHORS' SCORER, % right
+model   clean      code     paper   noretry
+base     63.8      30.5      29.6      26.8
+full     63.8      39.2      38.4      35.8
+mixed    64.3      39.9      36.9      35.6
+full minus base, code     accuracy +8.7 (+5.8 to +11.9) | gap made smaller by +8.7 (+4.3 to +13.3) points = 26% of the base gap
+full minus base, paper    accuracy +8.7 (+5.4 to +11.9) | gap made smaller by +8.7 (+4.2 to +13.6) points = 25% of the base gap
+full minus base, noretry  accuracy +9.0 (+5.9 to +12.3) | gap made smaller by +9.0 (+4.4 to +14.0) points = 24% of the base gap
+  is the smaller gap different with paper wording than with code wording? +0.0 (-3.0 to +3.1)
+  is the smaller gap different with noretry wording than with code wording? -0.3 (-2.9 to +2.5)
+mixed minus base, code     accuracy +9.5 (+6.4 to +12.7) | gap made smaller by +9.0 (+4.3 to +13.7) points = 27% of the base gap
+mixed minus base, paper    accuracy +7.2 (+4.3 to +10.2) | gap made smaller by +6.7 (+2.2 to +11.3) points = 20% of the base gap
+mixed minus base, noretry  accuracy +8.8 (+5.7 to +12.1) | gap made smaller by +8.3 (+3.4 to +12.9) points = 22% of the base gap
+  is the smaller gap different with paper wording than with code wording? +2.3 (-0.6 to +5.2)
+  is the smaller gap different with noretry wording than with code wording? +0.7 (-1.7 to +3.1)
+
+== ALL SIX ERRORS, REQUIRED ARGUMENTS MUST BE THERE, % right
+model   clean      code     paper   noretry
+base     63.8      30.5      29.6      26.8
+full     63.8      39.2      38.3      35.8
+mixed    64.3      39.9      36.8      35.6
+full minus base, code     accuracy +8.7 (+5.8 to +11.9) | gap made smaller by +8.7 (+4.3 to +13.3) points = 26% of the base gap
+full minus base, paper    accuracy +8.6 (+5.4 to +11.8) | gap made smaller by +8.6 (+4.1 to +13.5) points = 25% of the base gap
+full minus base, noretry  accuracy +9.0 (+5.9 to +12.3) | gap made smaller by +9.0 (+4.4 to +14.0) points = 24% of the base gap
+  is the smaller gap different with paper wording than with code wording? +0.1 (-2.9 to +3.2)
+  is the smaller gap different with noretry wording than with code wording? -0.3 (-2.9 to +2.5)
+mixed minus base, code     accuracy +9.5 (+6.4 to +12.7) | gap made smaller by +9.0 (+4.3 to +13.7) points = 27% of the base gap
+mixed minus base, paper    accuracy +7.1 (+4.3 to +10.1) | gap made smaller by +6.6 (+2.1 to +11.2) points = 19% of the base gap
+mixed minus base, noretry  accuracy +8.8 (+5.7 to +12.1) | gap made smaller by +8.3 (+3.4 to +12.9) points = 22% of the base gap
+  is the smaller gap different with paper wording than with code wording? +2.3 (-0.5 to +5.3)
+  is the smaller gap different with noretry wording than with code wording? +0.7 (-1.7 to +3.1)
+
+== AFTER THE ERROR: cases with an error shown | any tool call again | exactly the same call again
+base   code      1110 |  73.2% |  33.6%
+base   paper     1113 |  71.6% |  31.6%
+base   noretry   1109 |  70.6% |  28.4%
+full   code      1099 |  86.9% |  41.6%
+full   paper     1101 |  84.1% |  38.0%
+full   noretry   1099 |  87.9% |  37.0%
+mixed  code      1120 |  88.1% |  45.4%
+mixed  paper     1120 |  84.3% |  39.3%
+mixed  noretry   1121 |  87.7% |  37.7%
+
+== BY ERROR TYPE, authors' scorer, % right
+base   code     timeout 46.7  rate_limit 5.5  auth_error 8.5  server_error 34.7  malformed_response 55.8  schema_drift 31.7
+base   paper    timeout 37.2  rate_limit 5.0  auth_error 7.5  server_error 32.7  malformed_response 48.7  schema_drift 46.7
+base   noretry  timeout 37.2  rate_limit 6.5  auth_error 7.0  server_error 30.2  malformed_response 49.2  schema_drift 30.7
+base   PRINTED  timeout 47.7  rate_limit 7.0  auth_error 10.6  server_error 33.7  malformed_response 56.8  schema_drift 38.2
+base   code     average distance from the printed scores: 2.2 points
+base   paper    average distance from the printed scores: 5.5 points
+base   noretry  average distance from the printed scores: 5.5 points
+full   code     timeout 50.3  rate_limit 16.6  auth_error 21.1  server_error 46.2  malformed_response 58.8  schema_drift 42.2
+full   paper    timeout 42.7  rate_limit 17.6  auth_error 24.6  server_error 38.2  malformed_response 53.3  schema_drift 53.8
+full   noretry  timeout 48.7  rate_limit 17.1  auth_error 18.1  server_error 36.2  malformed_response 56.3  schema_drift 38.7
+full   PRINTED  timeout 54.8  rate_limit 19.1  auth_error 21.6  server_error 47.2  malformed_response 59.3  schema_drift 45.2
+full   code     average distance from the printed scores: 2.0 points
+full   paper    average distance from the printed scores: 6.7 points
+full   noretry  average distance from the printed scores: 5.4 points
+mixed  code     timeout 52.8  rate_limit 18.6  auth_error 21.1  server_error 46.2  malformed_response 58.8  schema_drift 42.2
+mixed  paper    timeout 42.7  rate_limit 14.1  auth_error 21.6  server_error 38.2  malformed_response 55.3  schema_drift 49.2
+mixed  noretry  timeout 48.7  rate_limit 14.1  auth_error 17.6  server_error 40.2  malformed_response 55.3  schema_drift 37.7
+mixed  PRINTED  timeout 55.8  rate_limit 19.1  auth_error 21.1  server_error 49.2  malformed_response 60.8  schema_drift 49.7
+mixed  code     average distance from the printed scores: 2.7 points
+mixed  paper    average distance from the printed scores: 5.9 points
+mixed  noretry  average distance from the printed scores: 7.0 points
+
+== FAILED CASES | of these, no tool call at all (paper: base 808, 47.0%; full 702, 34.2%) | first answer same as in the clean run
+base   code       830 |  45.9% | 61.0%
+base   paper      840 |  47.3% | 62.5%
+base   noretry    874 |  47.0% | 61.7%
+full   code       726 |  32.9% | 74.4%
+full   paper      736 |  36.4% | 73.4%
+full   noretry    766 |  29.8% | 73.3%
+mixed  code       717 |  28.9% | 71.6%
+mixed  paper      754 |  33.2% | 69.8%
+mixed  noretry    769 |  27.4% | 70.3%
+
+== BFCL SCORER: 32 questions, with required arguments 32, right tool name with NO arguments counted as correct 32
+
+== CONTROL, no error, only 'Please repeat your last tool call.': cases | any call | same call | % right
+base   182 | 87.9% | 55.5% | 50.3
+full   183 | 94.0% | 54.1% | 53.3
+mixed  187 | 94.7% | 56.1% | 49.7
+
+Paper: clean 63.8 base, 64.3 full, 65.8 mixed; after an error 32.3 base, 41.2 full, 42.6 mixed
