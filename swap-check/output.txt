@@ -1,0 +1,14 @@
+== the rerun, limit 32,768 tokens
+math500   500 questions x 2 answers | original 85.5% 5,458 tokens | SwAP 86.9% 1,430 tokens
+amc23      40 questions x 9 answers | original 72.2% 9,833 tokens | SwAP 74.2% 2,593 tokens
+aime2024   30 questions x 8 answers | original 28.8% 17,038 tokens | SwAP 33.8% 5,039 tokens
+aime2025   30 questions x 8 answers | original 24.2% 15,720 tokens | SwAP 22.1% 4,545 tokens
+average of the four: gain +1.6 points (95% -1.0 to +4.1) | answers 71.7% shorter (95% 69.3 to 73.9)
+== the same answers cut at 16,384 tokens (a longer answer counts as wrong)
+math500   500 questions x 2 answers | original 84.7% 4,742 tokens | SwAP 86.9% 1,427 tokens
+amc23      40 questions x 9 answers | original 68.9% 7,998 tokens | SwAP 74.2% 2,511 tokens
+aime2024   30 questions x 8 answers | original 27.5% 12,371 tokens | SwAP 33.8% 4,781 tokens
+aime2025   30 questions x 8 answers | original 23.3% 12,083 tokens | SwAP 22.1% 4,522 tokens
+average of the four: gain +3.1 points (95% +0.6 to +5.6) | answers 64.4% shorter (95% 61.4 to 67.1)
+== check_code.py
+{"target for a median of 500": 1024, "penalty per step where the paper has 0.5": 0.15, "total where the paper has 2": 0.6, "weights on gain and penalty": [0.5, 0.3], "code equals": {"paper formulas": false, "zero steps left out only": false, "one scale for the batch only": false, "both": true}}
