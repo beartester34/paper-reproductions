@@ -1,0 +1,17 @@
+$ python3 check_bfs.py
+test: base correct %, thinking tokens, unfinished % | BFS-PO the same
+  gsm8k [87.3, 885, 4.1] | [88.5, 437, 0.0]
+  math-500 [64.9, 1637, 28.2] | [80.5, 976, 1.2]
+  amc2023 [38.4, 2068, 55.5] | [60.6, 1558, 4.2]
+  mmlu-stem [76.1, 1136, 9.0] | [79.3, 465, 0.0]
+  average [66.7, 1431, 24.2] | [77.2, 859, 1.4]
+gain 10.5 (8.6, 12.6) | shorter by % 40.0 (34.4, 44.7) | with unfinished thinking counted as 4,096: 54.9
+points of the gain: pairs with an unfinished answer 9.6 | pairs where both finished 1.0
+only the rounds the rules needed: gain 10.4 shorter 39.4
+right answers marked wrong for a percent sign: {'base': 14, 'bfs-po': 0} | counted as right: gain on GSM8K 1.1 -> 0.1 | average gain 10.5 -> 10.3
+
+$ python3 check_code.py PATH_TO_BFS-PO
+1. Percent sign. 10% is read as 0.1
+   answer 10%, key 10: False   with include_percentage=True: True
+   answer 10, key 10: True   with include_percentage=True: True
+2. Reward of the shared first tokens. Code: 0.60   Average of the children, as in the paper: 0.33   Average of all answers below: 0.60
