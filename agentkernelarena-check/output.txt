@@ -1,0 +1,20 @@
+Agent                        seen unseen failed  failed%  net  lost, of the kernels correct on seen inputs
+Cursor / GPT-5.4 High          50     43     29    40.3%    7  7 of 50 (14.0%) to 29 of 50 (58.0%)
+Cursor / Composer 2            72     46     26    36.1%   26  26 of 72 (36.1%)
+Cursor / GPT-5.3-Codex High    64     54     18    25.0%   10  10 of 64 (15.6%) to 18 of 64 (28.1%)
+Claude Code / Opus 4.6         70     59     13    18.1%   11  11 of 70 (15.7%) to 13 of 70 (18.6%)
+Cursor / Opus 4.7 High         72     59     13    18.1%   13  13 of 72 (18.1%)
+Claude Code / Sonnet 4.6       72     62     10    13.9%   10  10 of 72 (13.9%)
+Cursor / Opus 4.6 High         71     64      8    11.1%    7  7 of 71 (9.9%) to 8 of 71 (11.3%)
+Codex / GPT-5.3-Codex          72     65      7     9.7%    7  7 of 72 (9.7%)
+
+GPT-5.4 High on the seen inputs: 22 of 72 did not compile, 22 of 72 not correct
+59.7% as a share of the 50 kernels correct on the seen inputs: no whole number fits
+59.7% as a share of all 72: [43]
+Score of a correct 2x kernel with the paper's formula: 320
+
+e3666901: original_run_pass_correctness appears on 1 line
+  line 234: "original_run_pass_correctness": run_result.get("pass_correctness", False),
+
+7ab6bdd3: original_run_pass_correctness appears on 1 line
+  line 235: "original_run_pass_correctness": run_result.get("pass_correctness", False),
